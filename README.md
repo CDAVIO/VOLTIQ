@@ -4,7 +4,7 @@
 
 Electric car diagnostics for Mac. VOLTIQ reads state of health, every cell, live drive data
 and trouble codes from a fully electric car through an OBD adapter. It only reads: nothing
-is ever written to the car.
+is ever written to the car. The Full Check report is saved as a PDF.
 
 **Website and download:** <https://cdavio.github.io/VOLTIQ/>
 
