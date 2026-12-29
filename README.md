@@ -3,8 +3,12 @@
 # VOLTIQ
 
 Electric car diagnostics for Mac. VOLTIQ reads state of health, every cell, live drive data
-and trouble codes from a fully electric car through an OBD adapter. It only reads: nothing
-is ever written to the car. The Full Check report is saved as a PDF.
+and trouble codes from a fully electric car through an OBD adapter. It reads: codes are never
+cleared and no setting of the car is written. The Full Check report is saved as a PDF.
+
+New in 1.2: **Light Show** for the Nissan Leaf (2013 to 2015). It flashes the low beams of
+a parked car in a pattern, stays off until you allow it, and is not yet confirmed on a
+real car.
 
 **Website and download:** <https://cdavio.github.io/VOLTIQ/>
 

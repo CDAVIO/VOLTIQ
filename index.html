@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#140a06">
 <title>VOLTIQ — Electric car diagnostics for Mac</title>
-<meta name="description" content="VOLTIQ reads battery health, every cell, live drive data and trouble codes from a fully electric car through an OBD adapter. Read-only. For MacBook, iMac and Mac mini.">
+<meta name="description" content="VOLTIQ reads battery health, every cell, live drive data and trouble codes from a fully electric car through an OBD adapter. For MacBook, iMac and Mac mini.">
 <meta property="og:title" content="VOLTIQ — Electric car diagnostics for Mac">
 <meta property="og:description" content="Battery health, every cell, live drive data and trouble codes, read straight from the OBD port.">
 <meta property="og:image" content="https://cdavio.github.io/VOLTIQ/shots/battery.jpg">
@@ -26,13 +26,13 @@
   <section class="hero">
     <p class="eyebrow">For fully electric cars</p>
     <h1>Know your battery<br>before the dealer does.</h1>
-    <p class="lead">VOLTIQ reads state of health, every cell, live drive data and trouble codes straight from the OBD port of your electric car. It only reads. Nothing is ever written to the car.</p>
+    <p class="lead">VOLTIQ reads state of health, every cell, live drive data and trouble codes straight from the OBD port of your electric car. It reads: codes are never cleared and no setting of the car is ever written.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/CDAVIO/VOLTIQ/releases/latest/download/VOLTIQ.dmg">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.8 12 15.2l4.5-4.4M5 19.5h14"/></svg>Download for Mac</a>
       <a class="btn" href="#adapter">Which adapter to buy</a>
     </div>
-    <p class="fine">Version <span id="ver">1.1.0</span> · macOS 13 or later · Apple silicon and Intel · MacBook, iMac, Mac mini</p>
+    <p class="fine">Version <span id="ver">1.2.0</span> · macOS 13 or later · Apple silicon and Intel · MacBook, iMac, Mac mini</p>
     <figure class="window"><img id="heroShot" src="shots/battery.jpg" alt="VOLTIQ showing the battery of a Nissan Leaf: 72 percent charge, 14 kWh, 90 km range, 82.3 percent health" width="1600" height="1075"></figure>
   </section>
 
@@ -55,7 +55,18 @@
       <article class="card"><h3>Drive</h3><p>Speed, gear, battery power with regeneration, motor and climate power, and a trip computer.</p></article>
       <article class="card"><h3>Trouble Codes</h3><p>The fault memory of every control unit that answers, each code with its status. Codes are read, never cleared.</p></article>
       <article class="card"><h3>Full Check</h3><p>One health report for the whole car, saved as a PDF you can keep or hand to a buyer.</p></article>
-      <article class="card"><h3>Console</h3><p>A raw adapter terminal for the curious, with the same rule as the rest of the app: requests that read, and nothing else.</p></article>
+      <article class="card"><h3>Console</h3><p>A raw adapter terminal for the curious, with one rule: requests that read, and nothing else.</p></article>
+    </div>
+  </section>
+
+  <section id="show" class="block">
+    <h2>Light Show for the Leaf</h2>
+    <p class="sub">Flash the low beams of a parked Nissan Leaf in a pattern: Full Show, Christmas or Crazy.</p>
+    <figure class="window"><img src="shots/show.jpg" alt="The Light Show card in Full Check, with the Crazy pattern running and the low beams on" width="1600" height="1075" loading="lazy"></figure>
+    <p class="fine">Sample data from a simulated car.</p>
+    <div class="grid two">
+      <article class="card"><h3>How it works</h3><p>VOLTIQ asks the body control module to switch the low beams on and off, with the same lamp test a workshop tool uses. It is the one place where the app does more than read, so it stays off until you allow it, and it runs only with the car in P and standing still.</p></article>
+      <article class="card"><h3>What to expect</h3><p>Low beams only, at most two flashes a second, for Leaf model years 2013 to 2015. The commands come from the open-source community and have been checked against a simulated car; confirmation on a real Leaf is in progress. Other cars are not supported.</p></article>
     </div>
   </section>
 
@@ -116,7 +127,7 @@
       <a class="btn primary" href="https://github.com/CDAVIO/VOLTIQ/releases/latest/download/VOLTIQ.dmg">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.8 12 15.2l4.5-4.4M5 19.5h14"/></svg>Download for Mac</a>
     </div>
-    <p class="fine">Read-only by design. Use it parked, never while driving.</p>
+    <p class="fine">Use it parked, never while driving.</p>
   </section>
 </main>
 
