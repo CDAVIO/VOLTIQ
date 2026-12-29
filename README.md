@@ -7,6 +7,9 @@ tire pressures and trouble codes from a fully electric car through an OBD adapte
 and it clears trouble codes only when you ask. No setting of the car is written. The Full
 Check report is saved as a PDF.
 
+New in 1.3.2: the app opens clean, without the car of the last session, and clears the car
+from every screen after a disconnect.
+
 New in 1.3.1: a **widget** at the top of every screen with battery charge, charger power
 and consumption, a plain battery platform picture without a make, and the marks of BYD,
 Cupra and Lexus.
