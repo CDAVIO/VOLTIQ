@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#140a06">
+<title>VOLTIQ — Electric car diagnostics for Mac</title>
+<meta name="description" content="VOLTIQ reads battery health, every cell, live drive data and trouble codes from a fully electric car through an OBD adapter. Read-only. For MacBook, iMac and Mac mini.">
+<meta property="og:title" content="VOLTIQ — Electric car diagnostics for Mac">
+<meta property="og:description" content="Battery health, every cell, live drive data and trouble codes, read straight from the OBD port.">
+<meta property="og:image" content="https://cdavio.github.io/VOLTIQ/shots/battery.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-256.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="VOLTIQ"><img src="icon-256.png" alt="" width="40" height="40"><strong>VOLTIQ</strong></a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">For fully electric cars</p>
+    <h1>Know your battery<br>before the dealer does.</h1>
+    <p class="lead">VOLTIQ reads state of health, every cell, live drive data and trouble codes straight from the OBD port of your electric car. It only reads. Nothing is ever written to the car.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/CDAVIO/VOLTIQ/releases/latest/download/VOLTIQ.dmg">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.8 12 15.2l4.5-4.4M5 19.5h14"/></svg>Download for Mac</a>
+      <a class="btn" href="#adapter">Which adapter to buy</a>
+    </div>
+    <p class="fine">Version <span id="ver">1.0.0</span> · macOS 13 or later · Apple silicon and Intel · MacBook, iMac, Mac mini</p>
+    <figure class="window"><img id="heroShot" src="shots/battery.jpg" alt="VOLTIQ showing the battery of a Nissan Leaf: 72 percent charge, 14 kWh, 90 km range, 82.3 percent health" width="1600" height="1075"></figure>
+  </section>
+
+  <section id="screens" class="block">
+    <h2>Eight screens. One clear picture.</h2>
+    <p class="sub">Good values are green, bad values are red. Everything else stays out of the way.</p>
+    <div class="tabs" role="tablist" aria-label="Screens">
+      <button role="tab" aria-selected="true" data-shot="battery" data-alt="Battery screen">Battery</button>
+      <button role="tab" aria-selected="false" data-shot="drive" data-alt="Drive screen">Drive</button>
+      <button role="tab" aria-selected="false" data-shot="cells" data-alt="Cells screen">Cells</button>
+      <button role="tab" aria-selected="false" data-shot="dtc" data-alt="Trouble Codes screen">Trouble Codes</button>
+      <button role="tab" aria-selected="false" data-shot="check" data-alt="Full Check screen">Full Check</button>
+      <button role="tab" aria-selected="false" data-shot="connect" data-alt="Connect screen">Connect</button>
+    </div>
+    <figure class="window"><img id="tabShot" src="shots/battery.jpg" alt="Battery screen" width="1600" height="1075" loading="lazy"></figure>
+    <p class="fine">Screens show sample data.</p>
+    <div class="grid">
+      <article class="card"><h3>Battery</h3><p>Charge, energy, range and state of health, with capacity in Ah, pack voltage and current, temperatures and charge counts.</p></article>
+      <article class="card"><h3>Cells</h3><p>Every cell voltage against the pack average. The weakest and the strongest cell are marked, and so is the spread between them.</p></article>
+      <article class="card"><h3>Drive</h3><p>Speed, gear, battery power with regeneration, motor and climate power, and a trip computer.</p></article>
+      <article class="card"><h3>Trouble Codes</h3><p>The fault memory of every control unit that answers, each code with its status. Codes are read, never cleared.</p></article>
+      <article class="card"><h3>Full Check</h3><p>One health report for the whole car, saved as a file you can keep or hand to a buyer.</p></article>
+      <article class="card"><h3>Console</h3><p>A raw adapter terminal for the curious, with the same rule as the rest of the app: requests that read, and nothing else.</p></article>
+    </div>
+  </section>
+
+  <section id="cars" class="block">
+    <h2>Built for electric. Only electric.</h2>
+    <p class="sub">No petrol, no hybrid, no diesel. Scan the car, confirm make, model and year, and the dashboard opens.</p>
+    <div class="grid two">
+      <article class="card tall">
+        <span class="tag ok">Full profile</span>
+        <h3>Nissan Leaf, e-NV200 and Ariya</h3>
+        <p>State of health, all cell voltages, temperatures, charging data and every control unit. The Leaf profile covers cars from 2011 onwards and follows what the open-source community has documented.</p>
+      </article>
+      <article class="card tall">
+        <span class="tag">Standard profile</span>
+        <h3>Every other electric car</h3>
+        <p>Tesla, Hyundai, Kia, Volkswagen, Audi, Porsche, BMW, Mercedes-Benz, BYD, Renault and the rest open with the standard OBD-II profile: basic live data and emission-related codes. Some cars answer little or nothing to standard requests.</p>
+      </article>
+    </div>
+    <p class="note">Version 1.0 is new. It has been checked end to end against a simulated Leaf, and confirmation on real cars is in progress. If a value looks wrong on your car, the Console export shows exactly what the car answered.</p>
+  </section>
+
+  <section id="adapter" class="block">
+    <h2>Which adapter to buy</h2>
+    <p class="sub">VOLTIQ talks to any ELM327-compatible OBD adapter. For a Mac, the simple choice is Bluetooth LE.</p>
+    <div class="grid two">
+      <article class="card tall">
+        <span class="tag ok">Recommended</span>
+        <h3>Bluetooth LE, the kind sold for iPhone</h3>
+        <p>Look for <b>Bluetooth 4.0</b>, <b>BLE</b> or <b>for iOS</b> on the box. A Mac uses the same Bluetooth LE as an iPhone, so an adapter that works with iPhone apps is the right kind. No pairing in System Settings: the app finds it.</p>
+        <ul>
+          <li>Vgate vLinker MC+</li>
+          <li>Vgate iCar Pro BLE 4.0</li>
+          <li>LELink 2</li>
+          <li>Veepeak OBDCheck BLE+</li>
+          <li>OBDLink CX</li>
+        </ul>
+      </article>
+      <article class="card tall">
+        <span class="tag bad">Avoid</span>
+        <h3>Classic Bluetooth and unbranded clones</h3>
+        <p>Adapters marked <b>Bluetooth 2.0</b>, <b>3.0</b> or <b>Android only</b> use classic Bluetooth. An iPhone cannot see them, and on a Mac they need pairing and a serial port.</p>
+        <p>The cheapest clones, often marked <b>v2.1</b>, tend to drop long replies. On a Leaf that means the block of 96 cell voltages never arrives.</p>
+        <p>Wi-Fi adapters and USB cables work as well: choose Wi-Fi or USB on the Connect screen.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="install" class="block">
+    <h2>Install in a minute</h2>
+    <ol class="steps">
+      <li><b>Download</b><span>Open <code>VOLTIQ.dmg</code> and drag VOLTIQ into Applications.</span></li>
+      <li><b>First open</b><span>The app is not notarised by Apple yet, so macOS asks once. Open System Settings, Privacy and Security, and choose Open Anyway.</span></li>
+      <li><b>Scan</b><span>Plug the adapter into the car, switch the car on, press Scan OBD and allow Bluetooth when macOS asks.</span></li>
+    </ol>
+    <p class="sub left">Or install from Terminal in one line, which skips the question on first open:</p>
+    <pre class="term"><code id="line">curl -fsSL https://cdavio.github.io/VOLTIQ/install.sh | bash</code><button class="btn sm" id="copy" type="button">Copy</button></pre>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/CDAVIO/VOLTIQ/releases/latest/download/VOLTIQ.dmg">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.8 12 15.2l4.5-4.4M5 19.5h14"/></svg>Download for Mac</a>
+    </div>
+    <p class="fine">Read-only by design. Use it parked, never while driving.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="brand" href="#top" aria-label="VOLTIQ"><img src="icon-256.png" alt="" width="28" height="28"><strong>VOLTIQ</strong></a>
+  <nav aria-label="Footer"><a href="#screens">Screens</a><a href="#cars">Cars</a><a href="#adapter">Adapter</a><a href="#install">Download</a><a href="https://github.com/CDAVIO/VOLTIQ/releases">Releases</a></nav>
+  <p>Not affiliated with or endorsed by any car maker. Names belong to their owners and are used only to say which cars the app reads.</p>
+  <p>Copyright © 2026 CDAV.IO</p>
+</footer>
+
+<nav class="dock" aria-label="Sections">
+  <a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6.5 10v9.5h11V10"/></svg>Overview</a>
+  <a href="#screens"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="2.5"/><path d="M9 20h6"/></svg>Screens</a>
+  <a href="#cars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16.5v-3.2l2-5a2 2 0 0 1 1.9-1.3h8.2A2 2 0 0 1 18 8.3l2 5v3.2M4 13.3h16M4 16.5h16M6.5 16.5v2M17.5 16.5v2"/></svg>Cars</a>
+  <a href="#adapter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7.2l10 9.6-5 4.2V3l5 4.2-10 9.6"/></svg>Adapter</a>
+  <a href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.8 12 15.2l4.5-4.4M5 19.5h14"/></svg>Download</a>
+</nav>
+<script src="site.js"></script>
+</body>
+</html>
