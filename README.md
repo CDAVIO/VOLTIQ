@@ -7,6 +7,12 @@ tire pressures and trouble codes from a fully electric car through an OBD adapte
 and it clears trouble codes only when you ask. No setting of the car is written. The Full
 Check report is saved as a PDF.
 
+New in 1.4: a **full profile for Hyundai and Kia** (IONIQ 5, IONIQ 6, Kona Electric, EV6,
+Niro EV) with state of health, every cell voltage, temperatures, charge counters, tire
+pressures and trouble codes. It follows publicly documented read requests and has not been
+on a real car yet, and the app says so. The list of makes now shows under each one whether
+it opens with a full or a standard profile.
+
 New in 1.3.2: the app opens clean, without the car of the last session, and clears the car
 from every screen after a disconnect.
 
@@ -41,11 +47,12 @@ curl -fsSL https://cdavio.github.io/VOLTIQ/install.sh | bash
 
 | Profile | Cars | What you get |
 | --- | --- | --- |
-| Full | Nissan Leaf and e-NV200 (2011 onwards), Nissan Ariya | State of health, all cell voltages, temperatures, charging data, every control unit |
+| Full | Nissan Leaf and e-NV200 (2011 onwards), Nissan Ariya, Hyundai IONIQ 5, IONIQ 6 and Kona Electric, Kia EV6 and Niro EV | State of health, all cell voltages, temperatures, charging data, every control unit |
 | Standard | Every other electric car | Basic live data and emission-related codes over standard OBD-II; some cars answer little or nothing |
 
-Version 1.0 is new. It has been checked end to end against a simulated Leaf, and
-confirmation on real cars is in progress.
+Every profile has been checked end to end against simulated cars. Confirmation on real
+cars is in progress, and the Hyundai and Kia profile has not been on a real car yet: if a
+value looks wrong on your car, trust the car's own display.
 
 ## Adapter
 
