@@ -7,6 +7,10 @@ tire pressures and trouble codes from a fully electric car through an OBD adapte
 and it clears trouble codes only when you ask. No setting of the car is written. The Full
 Check report is saved as a PDF.
 
+New in 1.3.1: a **widget** at the top of every screen with battery charge, charger power
+and consumption, a plain battery platform picture without a make, and the marks of BYD,
+Cupra and Lexus.
+
 New in 1.3: a **Tires** screen, the battery with charge and power in one picture, range at
 a full charge, consumption per 100 km, energy use split into battery, regeneration, 12 V
 equipment, heater and A/C, the version of every control unit, and **Clear codes** with the
